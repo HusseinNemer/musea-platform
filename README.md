@@ -1,15 +1,17 @@
 # MUSÉA
 
-A platform for a music academy and its store, live at **[museamusic.com](https://museamusic.com)**.
+A platform for a music academy and its store in Baalbek, Lebanon. It is live at **[museamusic.com](https://museamusic.com)**.
 
-![The MUSÉA store](assets/store.png)
+![The MUSÉA home page](assets/home.png)
 
-> This is a case study. The code is private because the site is in use.
+The code is private because the site is in use.
 
 ## What it does
 
 **Academy**
-- Courses, enrollment and lesson schedules
+- Pages for piano, oud, guitar and vocals, with prices, levels and schedules
+- Lessons in person or online, private or in a group
+- Enrollment and lesson schedules
 - Homework and tuition payments
 - A dashboard for each role: administrators, instructors, students and customers
 
@@ -20,7 +22,18 @@ A platform for a music academy and its store, live at **[museamusic.com](https:/
 
 The site works in English and Arabic, with a light and a dark theme.
 
-![Choosing a lesson format](assets/lessons.png)
+| Courses | Arabic version |
+|:--|:--|
+| ![Choosing an instrument](assets/courses.png) | ![The Arabic home page](assets/arabic.png) |
+| **Store** | **Lesson formats** |
+| ![The store](assets/store.png) | ![Choosing a lesson format](assets/lessons.png) |
+
+## Security
+
+- Every page uses HTTPS, and browsers are told to never use plain HTTP
+- A content security policy limits which scripts and files can load
+- Other sites cannot show it inside a frame
+- Private pages are kept out of search engines
 
 ## How it works
 
